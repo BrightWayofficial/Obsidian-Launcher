@@ -10,6 +10,7 @@
 - Memory Customization: Optimize game performance by adjusting the amount of RAM.
 - Loading Animation: A stylish loading animation makes the installation process more enjoyable.
 - Automatic Updates: The launcher automatically downloads and installs selected versions of the game.
+- Launcher Customization: Personalize your launcher with multiple color themes (Green, Orange, Purple, Red, Blue, Cyan, Pink).
 - Ease of Use: All settings and features are intuitive.
 
 ---
@@ -18,6 +19,7 @@
 - Style and Functionality: Elegant design and powerful features.
 - Mod Support: Easily add mods with Fabric/Forge.
 - Optimization: Adjust memory settings for weaker computers.
+- Customization: Choose your favorite color theme for the launcher.
 - Openness and Flexibility: Full control over your gaming experience.
 
 ---
