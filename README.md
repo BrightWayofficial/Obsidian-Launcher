@@ -16,6 +16,10 @@
 - Custom Version Creation: Create and manage your own version profiles with custom names and mod loader presets.
 - Improved Custom Version Storage: Custom versions are stored in separate files for easier management.
 - Ease of Use: All settings and features are intuitive.
+- Multilingual Support: Switch between English, Russian, Ukrainian, and Polish.
+- Game Directory Management: Easily access Minecraft game files and folders.
+- Installation Management: View installed Minecraft versions and manage them.
+- Launch Options: Customize additional Minecraft launch parameters.
 
 ---
 
@@ -28,6 +32,8 @@
 - Convenient Downloads: Track download progress and enjoy an improved loading animation.
 - Flexible Settings: Customize automatic updates and launcher behavior.
 - Openness and Flexibility: Full control over your gaming experience.
+- Multilingual Interface: Use the launcher in your preferred language.
+- Easy Management: Conveniently manage Minecraft installations and game files.
 
 ---
 
@@ -42,6 +48,8 @@
    - Enable or disable Debug Mode to show or hide the console.
    - Enable or disable automatic updates for Fabric and Forge.
    - Enable or disable the option to automatically close the launcher after Minecraft starts.
+   - Select your preferred interface language (English, Russian, Ukrainian, or Polish).
+   - Configure additional Minecraft launch options.
 
 3. Customize Launcher:
    - Click the ✎ button to open the personalization panel.
@@ -58,3 +66,8 @@
 5. Launch the Game:
    - After launching Minecraft, the "Play" button changes to "Exit Game".
    - Click "Exit Game" to close the game.
+
+<img width="1186" height="793" alt="image" src="https://github.com/user-attachments/assets/10034cb1-9054-4b1e-9cd3-1d1d3624f7e7" />
+<img width="1186" height="793" alt="image" src="https://github.com/user-attachments/assets/340733cb-f224-4b50-868b-dee3845754e5" />
+<img width="1186" height="793" alt="image" src="https://github.com/user-attachments/assets/6b78d306-559c-4d87-9f83-feaea77c5763" />
+<img width="1186" height="793" alt="image" src="https://github.com/user-attachments/assets/fade84b9-0268-4f29-99f9-94e11527e286" />
